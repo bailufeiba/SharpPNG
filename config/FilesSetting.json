@@ -1,0 +1,10 @@
+[
+    {
+        "path": "GameFramework/Res/FairyGui/GameConfig_atlas0.png",
+        "comparess": {
+            "compressionLevel": 9,
+            "adaptiveFiltering": false,
+            "effort": 10
+        }
+    }
+]

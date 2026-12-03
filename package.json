@@ -1,0 +1,24 @@
+{
+  "name": "sharppng",
+  "version": "1.0.0",
+  "description": "基于 [sharp](https://github.com/lovell/sharp) 的图片批量压缩命令行工具。递归压缩指定目录下的所有图片，输出到 `OUT_PNG` 并写回源目录，同时通过 md5 记录避免重复压缩。",
+  "homepage": "https://github.com/bailufeiba/SharpPNG#readme",
+  "bugs": {
+    "url": "https://github.com/bailufeiba/SharpPNG/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bailufeiba/SharpPNG.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script/index.js",
+  "scripts": {
+    "start": "node script/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  }
+}
